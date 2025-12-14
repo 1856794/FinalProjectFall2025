@@ -1,0 +1,3 @@
+Enter path for registration.csv: C:\tmp\registration.csv
+Enter path for output.txt: C:\tmp\output.txt
+Output written to: C:\tmp\output.txt
